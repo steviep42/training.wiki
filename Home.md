@@ -10,7 +10,7 @@ We might in fact consider having two trainings with the first being more basic a
 * Experimental Design
 * Sources of error and bias along the workflow 
 * Best practices for quality control, validation and standardization. 
-* 16S analysis 
-* dada2 / phyloseq
+* 16S analysis dada2 / phyloseq
+* Challenges with traditional OTU selection
 
 
