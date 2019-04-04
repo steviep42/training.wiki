@@ -16,6 +16,10 @@ We might in fact consider having two trainings with the first being more basic a
 
 ## Motivations
 
+Strategy
+
 [[https://github.com/steviep42/training/blob/master/PICS/strategy.png]]
+
+Possible Approaches
 
 [[https://github.com/steviep42/training/blob/master/PICS/approaches.png]]
