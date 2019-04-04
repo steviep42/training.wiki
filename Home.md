@@ -14,3 +14,6 @@ We might in fact consider having two trainings with the first being more basic a
 * Challenges with traditional OTU selection
 
 
+[[https://github.com/steviep42/training/blob/master/PICS/approaches.png]]
+
+[[https://github.com/steviep42/training/blob/master/PICS/strategy.png]]
