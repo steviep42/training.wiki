@@ -14,9 +14,13 @@ DNANExus is currently being licensed by WCI in support of their ORIEN project. S
 
 ### How Much Will It Cost ? 
 
-That's under consideration. WCI is moving ahead with the purchase though we have vetted the idea with them that we could cost share on the license. The cost for a 2 year license is roughly equivalent to a full time Bioinformatics FTE. 
+That is under consideration. WCI is moving ahead with the purchase though we have vetted the idea with them that we could cost share on the license. The cost for a 2 year license is roughly equivalent to a full time experienced Bioinformatics FTE. 
 
 ### If We License DNANexus Do We Then Need Bioinformatics Personnel ? 
 
-Yes. Of course especially since using a system like this will allow users to more easily focus on science instead of "slinging data" around and using different computers (laptops, desktops, "borrowed clusters"). The idea is to reduce these distractions and impediments to productivity by using an organized system. The SON report makes clear that researchers need **more** assistance in analysis and interpretation not less. And while DNANexus will help stage, execute, and preserve multiple simultaneous investigations it will not perform interpretation for you. So, the human element will always be needed. Moreover, the existing bioinformatics and analysis personnel spend a significant amount of time shuffling around data and using various platforms for computation which takes them off track. Reducing this will help projects maintain focus. 
+Yes. Of course especially since using a system like this will allow users to more easily focus on science instead of "slinging data" around and using different computers (laptops, desktops, "borrowed clusters"). The SON report makes clear that researchers need **more** assistance in analysis and interpretation not less. And while DNANexus will help stage, execute, and preserve multiple simultaneous investigations it will not perform interpretation for you. So, the human element will always be needed. Moreover, the existing bioinformatics and analysis personnel spend a significant amount of time shuffling around data and using various platforms for computation which takes them off track. Reducing this will help projects maintain focus. The idea is to reduce these distractions and impediments to productivity by using an organized system. 
+
+### Where Will The Computers Be Set Up and Maintained ?
+
+They won't be as DNANExus is a 100% cloud-based solution that uses Amazon services underneath the hood to do its work. The user interface disguises this to the extent that users think the storage and computation is local. Once you have an account you then upload your data and manage it using folders just as you would locally except that DNANExus presents your data to the system in a way that makes it trivial to then execute established pipelines and manage the results alongside the original data. 
 
