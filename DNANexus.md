@@ -9,7 +9,7 @@ This typically involves tweaking parameters and thresholds used in software pipe
 
 ### Why Is This Being Considered ? 
 
-The results of the School of Nursing report that was presented to the Dean in early 2019 clearly show that faculty are keeping data in many different places such as Emory Box although that cannot be computed against. It's also frequently the case that the code used to generate intermediate and results is rarely co-located with the data. Moreover, there can be many collaborators who "touch" the data but because there is no common data sharing platform, the data winds up on different hard drives (desktops, laptops, computers at Ga Tech and Math/CS). Having shared storage is important as is the ability to compute against it.
+The results of the School of Nursing report that was presented to the Dean in early 2019 clearly show that faculty are keeping data in many different places such as Emory Box although that cannot be computed against. It's also frequently the case that the code used to generate intermediate and results is rarely co-located with the data. Moreover, there can be many collaborators who "touch" the data but because there is no common data sharing platform, the data winds up on different hard drives (desktops, laptops, computers at Ga Tech and Math/CS). Having shared storage is important as is the ability to compute against it. Obviously, a financial model for this service would first have to be developed and then approved by School Leadership. 
 
 ### Why DNANexus ?
 
@@ -33,5 +33,5 @@ They won't be as DNANExus is a 100% cloud-based solution that uses Amazon servic
 
 ### Will Use of DNANexus Be Compulsory ? 
 
-No. It's an option. A very attractive one but optional nonetheless. Those comfortable managing and computing against data locally might not need a system although it was a general complaint during the interview process that not being able to easily organize data for collaboration and reproducibility is a problem. 
+As mentioned previously, a workable financial model would have to be developed and then approved by SON leadership. Something like DNANExus would most likely represent an option. Those researchers who are comfortable managing and computing against data locally might not need a system although it was a general complaint during the interview process that not being able to easily organize data for collaboration and reproducibility is a problem. 
 
