@@ -14,7 +14,7 @@ DNANExus is currently being licensed by WCI in support of their ORIEN project. S
 
 ### How Much Will It Cost ? 
 
-That is under consideration. WCI is moving ahead with the purchase though we have vetted the idea with them that we could cost share on the license. The cost for a 2 year license is roughly equivalent to a full time experienced Bioinformatics FTE. 
+That is under consideration. WCI is moving ahead with the purchase though we have vetted the idea with them that we could cost share on the license. The cost for a 2 year license is roughly equivalent to a full time experienced Bioinformatics FTE. We are exploring a cost sharing model that would also take into account user support and some form of basic training. Even though the system is intuitive and easy to use it still requires some education to fully exploit especially as it relates to creating ad hoc pipelines. This is not a difficult procedure but depending on the complexity of the workflow it might require the involvement of someone familiar with things like JSON or XML. 
 
 ### If We License DNANexus Do We Then Need Bioinformatics Personnel ? 
 
