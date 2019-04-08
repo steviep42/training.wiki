@@ -3,7 +3,9 @@
 [DNANExus](https://www.dnanexus.com/) is a web-based tool for managing, organizing, and analyzing genomic data using an intuitive user interface. It also solves the problem of reproducibility by providing support for multiple versions of a given biomedical pipeline as well as the development of personal and ad hoc pipelines. It provides support for 10s or 100s of users as well as arbitrarily defined organizational groups (e.g. departments, schools, sub-groups, etc) in a way that allows for granular billing.  
 
 Managing and analyzing genomic data are two separate activities each with its own respective challenges. The process of obtaining data, cleaning, transforming, and organizing it so that it is suitable for down stream analysis can be a time consuming task though it is a necessity since data rarely arrives in a clean state. 
-Analysis brings challenges especially when exploring data for the first time which might result in unexpected results. This typically involves tweaking parameters and thresholds used in software pipelines to compensate, for example, for sequence quality, different organisms, or pooled data situations. Additionally, learning a computational environment can be time consuming.
+Analysis brings challenges especially when exploring data for the first time which might result in unexpected results. 
+
+This typically involves tweaking parameters and thresholds used in software pipelines to compensate, for example, for sequence quality, different organisms, or pooled data situations. Additionally, learning a computational environment can be time consuming.
 
 ### Why Is This Being Considered ? 
 
