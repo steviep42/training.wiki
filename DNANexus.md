@@ -21,13 +21,17 @@ That is under consideration. WCI is moving ahead with the purchase though licens
 
 Even though the system is intuitive and easy to use it will still require orientation and education to fully exploit especially as it relates to creating ad hoc pipelines. This is not a difficult procedure but depending on the complexity of the workflow it might require the involvement of someone familiar with things like JSON or XML. 
 
-### If We License DNANexus Do We Then Need Bioinformatics Personnel ? 
+### Does DNANexus Replace Bioinformatics Personnel ? 
 
-Yes. Of course especially since using a system like this will allow users to more easily focus on science instead of "slinging data" around and using different computers (laptops, desktops, "borrowed clusters"). The SON report makes clear that researchers need **more** assistance in analysis and interpretation not less. And while DNANexus will help stage, execute, and preserve multiple simultaneous investigations it will not perform interpretation for you. 
+No - of course not.  The SON report makes clear that researchers need **more** assistance in analysis and interpretation not less. Using a system like this will allow users to more easily focus on science instead of "slinging data" around and using different computers (laptops, desktops, "borrowed clusters"). And while DNANexus will help stage, execute, and preserve multiple simultaneous investigations it will not perform interpretation for you. 
 
-So, the human element will always be needed. Moreover, the existing bioinformatics and analysis personnel spend a significant amount of time shuffling around data and using various platforms for computation which takes them off track. Reducing this will help projects maintain focus. The idea is to reduce these tangential impediments to productivity by using an organized system. 
+So, the human element will always be needed. Moreover, existing bioinformatics and analysis personnel spend a significant amount of time shuffling around data and using various platforms for computation which takes them off track. Reducing this will help projects maintain focus. The idea is to reduce these tangential impediments to productivity by using an organized system for data management and computation. 
 
 ### Where Will The Computers Be Set Up and Maintained ?
 
 They won't be as DNANExus is a 100% cloud-based solution that uses Amazon services underneath the hood to do its work. The user interface disguises this to the extent that users think the storage and computation is local. Once you have an account you then upload your data and manage it using folders just as you would locally except that DNANExus presents your data to the system in a way that makes it trivial to then execute established pipelines and manage the results alongside the original data. 
+
+### Will Use of DNANexus Be Compulsory ? 
+
+No. It's an option. A very attractive one but optional nonetheless. Those comfortable managing and computing against data locally might not need a system although it was a general complaint during the interview process that not being able to easily organize data for collaboration and reproducibility is a problem. 
 
