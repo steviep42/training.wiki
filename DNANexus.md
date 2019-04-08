@@ -4,7 +4,7 @@
 
 Managing and analyzing genomic data are two separate activities each with its own respective challenges. The process of obtaining data, cleaning, transforming, and organizing it so that it is suitable for down stream analysis can be a time consuming task though it is a necessity since data rarely arrives in a clean state. Analysis brings challenges especially when exploring data for the first time which might result in unexpected results. This typically involves tweaking parameters and thresholds used in software pipelines to compensate, for example, for sequence quality, different organisms, or pooled data situations. Additionally, learning a computational environment can be time consuming.
 
-### Why Are We Looking At This ? 
+### Why Is This Being Considered ? 
 
 The results of the School of Nursing report that was presented to the Dean in early 2019 clearly show that faculty are keeping data in many different places such as Emory Box although that cannot be computed against. It's also frequently the case that the code used to generate intermediate and results is rarely co-located with the data. Moreover, there can be many collaborators who "touch" the data but because there is no common data sharing platform, the data winds up on different hard drives (desktops, laptops, computers at Ga Tech and Math/CS). Having shared storage is important as is the ability to compute against it.
 
@@ -14,7 +14,7 @@ DNANExus is currently being licensed by WCI in support of their ORIEN project. S
 
 ### How Much Will It Cost ? 
 
-That is under consideration. WCI is moving ahead with the purchase though we have vetted the idea with them that we could cost share on the license. The cost for a 2 year license is roughly equivalent to a full time experienced Bioinformatics FTE. We are exploring a cost sharing model that would also take into account user support and some form of basic training. Even though the system is intuitive and easy to use it still requires some education to fully exploit especially as it relates to creating ad hoc pipelines. This is not a difficult procedure but depending on the complexity of the workflow it might require the involvement of someone familiar with things like JSON or XML. 
+That is under consideration. WCI is moving ahead with the purchase though license cost sharing is a possibility. The cost for a 2 year license is roughly equivalent to a full time experienced Bioinformatics FTE. A cost sharing model is being developed that would take into account user support and some form of basic training. Even though the system is intuitive and easy to use it will still require orientation and education to fully exploit especially as it relates to creating ad hoc pipelines. This is not a difficult procedure but depending on the complexity of the workflow it might require the involvement of someone familiar with things like JSON or XML. 
 
 ### If We License DNANexus Do We Then Need Bioinformatics Personnel ? 
 
