@@ -2,7 +2,7 @@
 
 [DNANExus](https://www.dnanexus.com/) is a web-based tool for managing, organizing, and analyzing genomic data using an intuitive user interface. It also solves the problem of reproducibility by providing support for multiple versions of a given biomedical pipeline as well as the development of personal and ad hoc pipelines. It provides support for 10s or 100s of users as well as arbitrarily defined organizational groups (e.g. departments, schools, sub-groups, etc) in a way that allows for granular billing.  
 
-Managing and analyzing genomic data are two separate activities each with its own respective challenges. The process of obtaining data, cleaning, transforming, and organizing it so that it is suitable for down stream analysis can be a time consuming task though it is a necessity since data rarely arrives in a clean state. Analysis brings challenges especially when exploring data for the first time which might result in unexpected results. This typically involves tweaking parameters and thresholds used in software pipelines to compensate, for example, for sequence quality, different organisms, or pooled data situations. Additionally, learning the computational environment can be time consuming. 
+Managing and analyzing genomic data are two separate activities each with its own respective challenges. The process of obtaining data, cleaning, transforming, and organizing it so that it is suitable for down stream analysis can be a time consuming task though it is a necessity since data rarely arrives in a clean state. Analysis brings challenges especially when exploring data for the first time which might result in unexpected results. This typically involves tweaking parameters and thresholds used in software pipelines to compensate, for example, for sequence quality, different organisms, or pooled data situations. Additionally, learning a computational environment can be time consuming.
 
 ## Why Are We Looking At This ? 
 
@@ -14,4 +14,9 @@ DNANExus is currently being licensed by WCI in support of their ORIEN project. S
 
 ## How Much Will It Cost ? 
 
-That's under consideration at this point. WCI is moving ahead with the purchase though we have vetted the idea with them that we could cost share on the license. The cost for a 2 year license is roughly equivalent to a full time Bioinformatics FTE.
+That's under consideration. WCI is moving ahead with the purchase though we have vetted the idea with them that we could cost share on the license. The cost for a 2 year license is roughly equivalent to a full time Bioinformatics FTE. 
+
+## If We License DNANexus Do We Then Need Bioinformatics Personnel ? 
+
+Yes. Of course especially since using a system like this will allow users to more easily focus on science instead of "slinging data" around and using different computers (laptops, desktops, "borrowed clusters"). The idea is to reduce these distractions and impediments to productivity by using an organized system. The SON report makes clear that researchers need **more** assistance in analysis and interpretation not less. And while DNANexus will help stage, execute, and preserve multiple simultaneous investigations it will not perform interpretation for you. So, the human element will always be needed. Moreover, the existing bioinformatics and analysis personnel spend a significant amount of time shuffling around data and using various platforms for computation which takes them off track. Reducing this will help projects maintain focus. 
+
