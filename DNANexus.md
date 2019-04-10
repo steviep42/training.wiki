@@ -33,5 +33,5 @@ They won't be as DNANExus is a 100% cloud-based solution that uses Amazon servic
 
 ### Will Use of DNANexus Be Compulsory ? 
 
-As mentioned previously, a workable financial model would have to be developed and then approved by SON leadership. Something like DNANExus would most likely represent an option. Those researchers who are comfortable managing and computing against data locally might not need a system although it was a general complaint during the interview process that not being able to easily organize data for collaboration and reproducibility is a problem. 
+This would be getting wayyy ahead of the game. As mentioned previously, a workable financial model would have to be developed and then approved by SON leadership.  Those researchers who are comfortable managing and computing against data locally might not need a system although it was a general complaint during the interview process that not being able to easily organize data for collaboration and reproducibility is a problem. 
 
